@@ -1,19 +1,19 @@
-**Meeting Date: **
+Meeting Date:
 
 Sep 6, 2023
 
 
-**Duration: **
+Duration:
 
 20 minutes
 
 
-**Absent: **
+Absent:
 
 None.  All present
 
 
-**Meeting Summary: **
+Meeting Summary:
 
 _- What have you done?_
 

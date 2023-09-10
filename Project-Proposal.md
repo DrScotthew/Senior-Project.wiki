@@ -1,4 +1,4 @@
-**### Team Project Proposal**
+Team Project Proposal
 
 ***
 

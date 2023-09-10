@@ -1,1 +1,1 @@
-Welcome to the Senior-Software-Project wiki!
+Welcome to the Pickin' Some Jims wiki!

@@ -1,13 +1,13 @@
-Meeting Date
+Meeting Date: 
 Sep 6, 2023
 
-Duration
+Duration: 
 20 minutes
 
-Absent
+Absent: 
 None.  All present
 
-Meeting Summary
+Meeting Summary: 
 - What have you done?
 We discussed the project as a whole and decided on what language(s) to implement (i.e. Python and C) and we agreed to use AI-generated gameplay.
 - What are you working on?

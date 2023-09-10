@@ -1,4 +1,4 @@
-Meeting Date: Sep 6, 2023
+Meeting Date: Sep 6, 2023 (10:00-10:20am)
 
 
 Duration: 20 minutes

@@ -1,16 +1,10 @@
-Meeting Date:
-
-Sep 6, 2023
+Meeting Date: Sep 6, 2023
 
 
-Duration:
-
-20 minutes
+Duration: 20 minutes
 
 
-Absent:
-
-None.  All present
+Absent: None.  All present
 
 
 Meeting Summary:

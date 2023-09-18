@@ -35,11 +35,8 @@ Absent: None. All present
 
 Meeting Summary:
 
-What have you done?
-We met in-class with the instructor to talk about the user story and the programming environment for our project.
+- What have you done? : We met in-class with the instructor to talk about the user story and the programming environment for our project.
 
-What are you working on?
-We are working on learning more about the user story while also refining our programming environments (Visual Studio, etc.).
+- What are you working on? : We are working on learning more about the user story while also refining our programming environments (Visual Studio, etc.).
 
-What do you plan to do next?
-We plan to finalize our coding environment choices, learn more about Python from our other class, and work on our user stories on Wednesday in-class.
+- What do you plan to do next? : We plan to finalize our coding environment choices, learn more about Python from our other class, and work on our user stories on Wednesday in-class.

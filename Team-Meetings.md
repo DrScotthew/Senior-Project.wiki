@@ -41,7 +41,7 @@ Meeting Summary:
 
 - What do you plan to do next? : We plan to finalize our coding environment choices, learn more about Python from our other class, and work on our user stories on Wednesday in-class.
 
-# Meeting 3
+# Meeting 4
 Meeting Date: Sep 25, 2023 (1:15-1:45pm)
 
 Duration: 30 minutes

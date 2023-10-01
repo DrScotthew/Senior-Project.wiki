@@ -40,3 +40,18 @@ Meeting Summary:
 - What are you working on? : We are working on learning more about the user story while also refining our programming environments (Visual Studio, etc.).
 
 - What do you plan to do next? : We plan to finalize our coding environment choices, learn more about Python from our other class, and work on our user stories on Wednesday in-class.
+
+# Meeting 3
+Meeting Date: Sep 25, 2023 (1:15-1:45pm)
+
+Duration: 30 minutes
+
+Absent: None. All present
+
+Meeting Summary:
+
+- What have you done? : We met online to talk more about the plan for our coding environment and languages for our project.
+
+- What are you working on? : We are working on completing our user stories for this week.
+
+- What do you plan to do next? : We plan to finish our user stories at the end of the week and go on to get ready to start coding for the project.

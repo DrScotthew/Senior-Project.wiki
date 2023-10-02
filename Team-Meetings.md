@@ -55,3 +55,16 @@ Meeting Summary:
 - What are you working on? : We are working on completing our user stories for this week.
 
 - What do you plan to do next? : We plan to finish our user stories at the end of the week and go on to get ready to start coding for the project.
+
+# Meeting 5
+Meeting Date: Oct 2, 2023 (9:50-10:10am)
+
+Duration: 20 minutes
+
+Absent: None. All present
+
+- What have you done? : We created the user stories last week and in this meeting we discussed the UML documentation and the class diagrams.
+
+- What are you working on? : We are working on the UML documentation and showing the different class diagrams.  We are also working on creating the different UI pages we will need for our program.
+
+- What do you plan to do next? : We plan to finish the UML documentation and UI pages to submit to the Github.

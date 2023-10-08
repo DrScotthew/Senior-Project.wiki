@@ -1,6 +1,6 @@
 ### **Class Diagram**
 
-![Group 3 Diagram (1)](https://github.com/DrScotthew/Pickin-Some-Jims/assets/103876400/ac3c4b84-0140-4088-b329-d0a6040bc7e8)
+![Group 3 Diagram (2)](https://github.com/DrScotthew/Pickin-Some-Jims/assets/103876400/e6c33479-0c57-4e87-9f25-422e78bf5ce1)
 
 
 ### **Component Diagram**

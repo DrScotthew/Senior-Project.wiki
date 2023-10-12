@@ -68,3 +68,16 @@ Absent: None. All present
 - What are you working on? : We are working on the UML documentation and showing the different class diagrams.  We are also working on creating the different UI pages we will need for our program.
 
 - What do you plan to do next? : We plan to finish the UML documentation and UI pages to submit to the Github.
+
+# Meeting 6
+Meeting Date: Oct 12, 2023 (17:00-17:30)
+
+Duration: 30 minutes
+
+Absent: None. All present
+
+- What have you done? : We discussed the project in terms of how we should code it and decided to pursue python coding first with pygame rather than using two different coding methods incorporated with each other.
+
+- What are you working on? : We are coding the first part of the game which is the title screen and making sure the random seed generator will function properly.
+
+- What do you plan to do next? : We plan to code through this week, next week, and the week after in order to submit Code Report 1.  We hope to have completed half or nearly half of our user stories by the first coding report.

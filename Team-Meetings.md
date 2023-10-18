@@ -81,3 +81,16 @@ Absent: None. All present
 - What are you working on? : We are coding the first part of the game which is the title screen and making sure the random seed generator will function properly.
 
 - What do you plan to do next? : We plan to code through this week, next week, and the week after in order to submit Code Report 1.  We hope to have completed half or nearly half of our user stories by the first coding report.
+
+# Meeting 7
+Meeting Date: Oct 18, 2023 (09:30-09:50)
+
+Duration: 20 minutes
+
+Absent: None. All present
+
+- What have you done? : We discussed with the instructor what we have done with the project in regards to the progress with the basic title screen and the options the player has in the beginning.
+
+- What are you working on? : We are finishing coding the title screen and working on creating a basic 'seed' to show for the first demo to the class.
+
+- What do you plan to do next? : We plan to code through this week and next week, submit our commits to the repo, and submit our individual coding reports to BB.  We plan to have the demo finished for the class by the due date.

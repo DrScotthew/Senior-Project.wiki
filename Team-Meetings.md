@@ -94,3 +94,16 @@ Absent: None. All present
 - What are you working on? : We are finishing coding the title screen and working on creating a basic 'seed' to show for the first demo to the class.
 
 - What do you plan to do next? : We plan to code through this week and next week, submit our commits to the repo, and submit our individual coding reports to BB.  We plan to have the demo finished for the class by the due date.
+
+# Meeting 8
+Meeting Date: Oct 25, 2023 (09:20-10:40)
+
+Duration: 80 minutes
+
+Absent: None. All present
+
+- What have you done? : We discussed with the instructor what we have done with the project in regards to the progress with the demo that we will be showing to the class next week.  We also talked about uploading to Github through Github Desktop.
+
+- What are you working on? : We are finishing coding demo playthrough, which will involve inventory access, different choices player can make (paths to go down, etc.), error control management, weapons/objects they can pick up, and more.
+
+- What do you plan to do next? : We plan to code through this week and complete our demo playthrough to be ready to show to the class next week.

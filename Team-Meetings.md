@@ -109,7 +109,7 @@ Absent: None. All present
 - What do you plan to do next? : We plan to code through this week and complete our demo playthrough to be ready to show to the class next week.
 
 # Meeting 9
-Meeting Date: Sep 6, 2023 (09:20-09:40am)
+Meeting Date: Nov 8, 2023 (09:20-09:40am)
 
 Duration: 20 minutes
 

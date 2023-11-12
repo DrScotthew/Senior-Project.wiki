@@ -107,3 +107,16 @@ Absent: None. All present
 - What are you working on? : We are finishing coding demo playthrough, which will involve inventory access, different choices player can make (paths to go down, etc.), error control management, weapons/objects they can pick up, and more.
 
 - What do you plan to do next? : We plan to code through this week and complete our demo playthrough to be ready to show to the class next week.
+
+# Meeting 9
+Meeting Date: Sep 6, 2023 (09:20-09:40am)
+
+Duration: 20 minutes
+
+Absent: None. All present
+
+- What have you done? : We have delegated new tasks for the project to stay consistent in our work while also figuring out how to approach the upcoming wanted features to implement in the game.
+
+- What are you working on? : We are researching more about utilizing ChatGPT into our program as a way to handle all user inputs instead of hard-coding each possibility.  We are also working on putting in save features for the game.
+
+- What do you plan to do next? : We plan to research more about using ChatGPT for user responses as well as preparing for working on the next task of random seed generation.

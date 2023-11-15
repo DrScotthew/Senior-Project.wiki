@@ -120,3 +120,16 @@ Absent: None. All present
 - What are you working on? : We are researching more about utilizing ChatGPT into our program as a way to handle all user inputs instead of hard-coding each possibility.  We are also working on putting in save features for the game.
 
 - What do you plan to do next? : We plan to research more about using ChatGPT for user responses as well as preparing for working on the next task of random seed generation.
+
+# Meeting 10
+Meeting Date: Nov 15, 2023 (09:20-09:45am)
+
+Duration: 25 minutes
+
+Absent: None. All present
+
+- What have you done? : We have worked on creating the basic seed generation protocol as well as ensuring the player's choice of highlight color is updated throughout the game instead of being hard-coded.  We also worked on the save feature to allow for the player to save their place in the story and access it later.
+
+- What are you working on? : We are researching more about ChatGPT in order to implement it into our code to allow for better user error control while also working on displaying all the 'effects' the player has.
+
+- What do you plan to do next? : We plan on updating the error control system, putting in an 'effects' and 'inventory' screen/display, as well as fixing any bugs along the way.

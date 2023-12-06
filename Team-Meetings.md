@@ -133,3 +133,16 @@ Absent: None. All present
 - What are you working on? : We are researching more about ChatGPT in order to implement it into our code to allow for better user error control while also working on displaying all the 'effects' the player has.
 
 - What do you plan to do next? : We plan on updating the error control system, putting in an 'effects' and 'inventory' screen/display, as well as fixing any bugs along the way.
+
+# Meeting 11
+Meeting Date: Nov 29, 2023 (09:20-09:35am)
+
+Duration: 15 minutes
+
+Absent: Jessie Wright
+
+- What have you done? : We have worked on furthering the random generation for the game as well as putting in better save features using JSON, etc.
+
+- What are you working on? : We are finalizing our preparations for the upcoming Phase 2 demo and creating our presentation for it to present to the class.
+
+- What do you plan to do next? : We plan on fixing different bugs/errors that may be present still, adding a few small features, cleaning up code, and presenting what we have worked on during Phase 2 next week.
